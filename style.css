@@ -1,0 +1,248 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  background: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.navbar a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #f39c12;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero h1 {
+  position: absolute;
+  bottom: 45%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Content */
+.content {
+  background: #3D144C;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.content p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.illustration {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.illustration img {
+  width: 500px;
+  border-radius: 10px;
+}
+
+/* Section Etika */
+.etika {
+  background: #ff00a2; /* pink cerah */
+  padding: 50px 30px;
+}
+
+.etika-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: flex-start;
+}
+
+.etika-text {
+  flex: 1;
+  color: white;
+}
+
+.etika-text h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.etika-text h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 25px 0 10px;
+}
+
+.etika-text p,
+.etika-text li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.etika-text ol,
+.etika-text ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+/* Kolom Gambar */
+.etika-images {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.etika-images img {
+  width: 400px;
+  border-radius: 8px;
+}
+
+/* Kolom Gambar */
+.etika-images {
+  flex: 0.4; /* sekitar 40% lebar halaman */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.etika-images img {
+  width: 100%;
+  height: 220px;   /* tinggi konsisten */
+  object-fit: cover; /* biar proporsional */
+  border-radius: 8px;
+}
+
+/* Section Prinsip */
+.prinsip {
+  background: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.prinsip h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.prinsip ol {
+  text-align: left;
+  max-width: 800px;
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #000;
+}
+
+/* Footer */
+.footer {
+  background: #3b0a45; /* ungu tua */
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.footer p {
+  color: white;
+  font-size: 14px;
+}
+
+/* Section Bahaya Plagiasi */
+.bahaya {
+  background: #3b0a45; /* ungu tua */
+  padding: 60px 30px;
+  color: white;
+}
+
+.bahaya-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+}
+
+/* Gambar dengan border pink */
+.bahaya-img {
+  flex: 0.4;
+  background: #ff00a2; /* border pink */
+  padding: 20px;
+}
+
+.bahaya-img img {
+  width: 100%;
+  display: block;
+}
+
+/* Teks */
+.bahaya-text {
+  flex: 0.6;
+}
+
+.bahaya-text h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.bahaya-text ol {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.bahaya-text li {
+  margin-bottom: 15px;
+}
+
+/* Responsive untuk HP */
+@media (max-width: 768px) {
+  .bahaya-container {
+    flex-direction: column;
+  }
+  .bahaya-img,
+  .bahaya-text {
+    flex: 1;
+  }
+}
